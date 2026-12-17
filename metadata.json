@@ -1,0 +1,6 @@
+{
+  "name": "Explain Like I'm 10",
+  "description": "A friendly, colorful learning app that turns complicated topics into simple, fun explanations with everyday analogies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

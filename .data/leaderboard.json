@@ -1,0 +1,47 @@
+[
+  {
+    "id": "lb-1797502262014-3aoy",
+    "playerName": "Curious Explorer",
+    "topic": "Black holes",
+    "mode": "Rapid Fire",
+    "score": 965,
+    "accuracy": 60,
+    "createdAt": 1797502262014
+  },
+  {
+    "id": "seed-1",
+    "playerName": "Maya",
+    "topic": "Black holes",
+    "mode": "Rapid Fire",
+    "score": 1420,
+    "accuracy": 90,
+    "createdAt": 1797494949430
+  },
+  {
+    "id": "seed-2",
+    "playerName": "Aarav",
+    "topic": "Photosynthesis",
+    "mode": "Boss Battle",
+    "score": 1180,
+    "accuracy": 100,
+    "createdAt": 1797437349430
+  },
+  {
+    "id": "seed-3",
+    "playerName": "Zoe",
+    "topic": "The Internet",
+    "mode": "Rapid Fire",
+    "score": 980,
+    "accuracy": 80,
+    "createdAt": 1797242949430
+  },
+  {
+    "id": "seed-4",
+    "playerName": "Leo",
+    "topic": "Gravity",
+    "mode": "Daily Challenge",
+    "score": 1650,
+    "accuracy": 100,
+    "createdAt": 1796292549430
+  }
+]

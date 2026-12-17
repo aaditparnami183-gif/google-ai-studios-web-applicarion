@@ -1,0 +1,66 @@
+{
+  "dateKey": "2026-12-17",
+  "topic": "How vaccines work",
+  "questions": [
+    {
+      "question": "What is inside a vaccine that helps your body learn?",
+      "options": [
+        "A superhero cape",
+        "A tiny, harmless piece of a germ",
+        "Strong soap",
+        "Magic dust"
+      ],
+      "correctIndex": 1,
+      "explanation": "A vaccine contains a tiny, safe piece of a germ so your body can practice fighting it without getting sick.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What are the tiny defenders in your body called that remember germs?",
+      "options": [
+        "BPA cells",
+        "Memory cells",
+        "Energy cells",
+        "Sleepy cells"
+      ],
+      "correctIndex": 1,
+      "explanation": "Memory cells are like security guards in your body that remember what bad germs look like.",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Why do we need a booster shot sometimes?",
+      "options": [
+        "To update our memory cells",
+        "To change our eye color",
+        "To grow taller",
+        "To make us run faster"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sometimes our memory cells forget details over time, so a booster is like a quick reminder class for them.",
+      "difficulty": "medium"
+    },
+    {
+      "question": "How do vaccines usually get into your body?",
+      "options": [
+        "By wearing them as a sticker",
+        "By eating a special candy",
+        "By a little poke with a needle",
+        "By drinking very cold water"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vaccines are usually given as a small shot in your arm with a tiny needle.",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What do antibodies do when they see the real germ later on?",
+      "options": [
+        "They hide under a bed",
+        "They invite it to a party",
+        "They trap and destroy it",
+        "They take a nap"
+      ],
+      "correctIndex": 2,
+      "explanation": "Antibodies are like special shields and weapons that lock onto the real germ and destroy it before it can make you very sick.",
+      "difficulty": "hard"
+    }
+  ]
+}
